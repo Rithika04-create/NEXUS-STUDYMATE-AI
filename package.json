@@ -1,0 +1,10 @@
+{
+  "name": "nexus-studymate-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "python3 -m http.server 5173",
+    "test": "node tests/check.js",
+    "build": "node scripts/build.js"
+  }
+}
